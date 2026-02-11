@@ -1,3 +1,7 @@
+/*
+  * 1640705339
+  * Jetsada Wijit
+*/
 import 'package:flutter/material.dart';
 
 class CourseInfoSection extends StatelessWidget {
