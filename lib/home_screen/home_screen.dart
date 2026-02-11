@@ -19,11 +19,10 @@ class _HomeScreenState extends State<HomeScreen> {
         width: double.infinity,
         height: double.infinity,
         child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
+          mainAxisAlignment: MainAxisAlignment.start,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Text("Jetsada"),
-            Text("Wijit")
+            Image.asset('assets/images/post_image.png')
           ],
         ),
       ),
