@@ -14,8 +14,12 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: HomeScreen()
+    return MaterialApp(
+      home: HomeScreen(),
+      theme: ThemeData(
+        fontFamily: 'Sarabun',
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.red)
+      ),
     );
   }
 }
