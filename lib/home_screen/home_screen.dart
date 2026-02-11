@@ -24,22 +24,29 @@ class _HomeScreenState extends State<HomeScreen> {
           children: [
             Image.asset('assets/images/post_image.png'),
 
-            Row(
-              children: [
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                        "Mobile Application Development 1",
-                      style: TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 20
-                      ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 20),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                            "Mobile Application Development 1",
+                          style: TextStyle(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 20
+                          ),
+                        ),
+                        Text("Jetsada Wijit, Student")
+                      ],
                     ),
-                    Text("Jetsada Wijit, Student")
-                  ],
-                ),
-              ],
+                  ),
+                  Icon(Icons.star, color: Colors.orange, size: 50,),
+                  Text("51")
+                ],
+              ),
             ),
           ],
         ),
